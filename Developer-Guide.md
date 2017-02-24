@@ -1,4 +1,4 @@
-In this Developer Guide with the basic concepts to start using the Desktop Agent and creating your own Plugin Device. 
+In this Developer Guide you can find the basic concepts to start using the Desktop Agent and creating your own Plugin Device. 
  
 
 ##  How to create a new Plugin

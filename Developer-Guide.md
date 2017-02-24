@@ -8,7 +8,7 @@ inside this interface are the properties that you should implement.
 * string ImgSource { get; }indicate the path plugin Icon 
 * string  InvokeAction (IPlugin Plugin, string Action, string ActionParams)This is the gateway of any call that is made to the plugin, the parameters provided in the method allows you to send parameters between the agent and any Ajax call.
 
-
+![alttest](./imagen.png)
 
 
 ## Important Configuration Keys 

@@ -23,7 +23,8 @@ In case your client has a local problem, you can get the error log located in th
 
 For developers who need to add a log with the **Trace the code** should add this code in the app.config used by the application and look for the file TraceDesktopAgent.log in the same place where the .exe of the project is running.
 
-   <system.diagnostics>
+~~~ xml
+ <system.diagnostics>
     <trace autoflush="true" indentsize="4">
       <listeners>
         <add name="myListener" type="System.Diagnostics.TextWriterTraceListener" initializeData="TraceDesktopAgent.log" />
@@ -32,7 +33,7 @@ For developers who need to add a log with the **Trace the code** should add this
     </trace>
   </system.diagnostics>
 
-
+~~~
 
 
 

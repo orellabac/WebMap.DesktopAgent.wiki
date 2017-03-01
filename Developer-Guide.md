@@ -18,6 +18,21 @@ Normally the first time you run the Agent may some elements changing between a C
 *	AGENT_PORT: Port to use
 *	PLUGIN_SEARCH_PATH: Location where you will find the available Dlls as Plugins
 
+## Error support and Trace information 
+In case your client has a local problem, you can get the error log located in the same path where the application was installed. This file explains the place where the error occurred, the type of error, the time it happened and the error. Stack Trace your code.
+
+For developers who need to add a log with the **Trace the code** should add this code in the app.config used by the application and look for the file TraceDesktopAgent.log in the same place where the .exe of the project is running.
+
+   <system.diagnostics>
+    <trace autoflush="true" indentsize="4">
+      <listeners>
+        <add name="myListener" type="System.Diagnostics.TextWriterTraceListener" initializeData="TraceDesktopAgent.log" />
+        <remove name="Default" />
+      </listeners>
+    </trace>
+  </system.diagnostics>
+
+
 
 
 
